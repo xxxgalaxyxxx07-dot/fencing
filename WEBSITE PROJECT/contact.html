@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        td{
+            padding-left:10px;
+            padding-right:10px;
+            padding-bottom:5px;
+            padding-top:5px;
+        }
+    </style>
+    <body style="background-image:url('fencingbackground.jpeg');background-size: contain; background-position: center top; background-repeat: no-repeat;">
+        <table style="background-color:white; width:100%">
+            <td><h1>FENCING</h1></td>
+            <td><a href="index.html">HOME</a></td>
+            <td><a href="about.html">ABOUT</a></td>
+            <td><a href="equipment.html">EQUIPMENT</a></td>
+            <td><a href="gallery.html">GALLERY</a></td>
+            <td>CONTACT</td>
+        </table>
+        <div style="background-color:white; padding:25px; width:400px; border-radius:15px;margin-top: 35px;margin-left: 80px;">
+            <h3>REGISTERATION FORM</h3>
+            <h4>First Name</h4>
+            <input type="text" placeholder="First Name">
+            <h4>Last Name</h4>
+            <input type="text" placeholder="Last Name">
+            <h4>Date of Birth</h4>
+            <input type="date" placeholder="Birth Date">
+            <h4>Email</h4>
+            <input type="text" placeholder="Email">
+            <h4>Course Interested In</h4>
+            <select id="weapon" name="weapon">
+                <option value="foil">Foil</option>
+                <option value="epee">Épée</option>
+                <option value="sabre">Sabre</option>
+            </select>
+            <h4>Frequently Asked Questions (FAQs)</h4>
+            <input type="text" placeholder="Ask Any Question (OPTIONAL)">
+            <br>
+            <br>
+            <button onclick="clear()">REGISTER</button>
+        </div>
+        <p style="text-align:center;margin-top:50px"><b>ALL INFORMATION BELOW IS FAKE!</b></p>
+        <p style="text-align:center">For more information, send a message!</p>
+        <div style="display:flex; justify-content:space-between;">
+            <p>Phone number: 1234-5678-9101</p>
+            <p>Email: information@fencingfederation.com</p>
+        </div>
+    </body>
+</html>

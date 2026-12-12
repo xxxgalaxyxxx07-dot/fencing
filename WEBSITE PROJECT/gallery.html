@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        td{
+            padding-left:10px;
+            padding-right:10px;
+            padding-bottom:5px;
+            padding-top:5px;
+        }
+        #container {
+            display:grid;
+            width:90%;
+            margin:auto;
+            border: solid black 1px;
+            grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+            gap:10px;
+            padding:10px;
+        }
+        #container > div{
+            aspect-ratio: 3/2;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit:cover;
+            object-position: center;
+        }
+    </style>
+    <body>
+        <table style="width:100%">
+            <td><h1>FENCING</h1></td>
+            <td><a href="index.html">HOME</a></td>
+            <td><a href="about.html">ABOUT</a></td>
+            <td><a href="equipment.html">EQUIPMENT</a></td>
+            <td>GALLERY</td>
+            <td><a href="contact.html">CONTACT</a></td>
+        </table>
+        <div id="container">
+            <div><img src="fencinggallery1.avif"></div>
+            <div><img src="fencinggallery2.avif"></div>
+            <div><img src="fencinggallery4.avif"></div>
+            <div><img src="fencinggallery3.avif"></div>
+            <div><img src="fencinggallery5.avif"></div>
+            <div><img src="fencinggallery6.jpg"></div>
+            <div><img src="fencinggallery7.jpeg"></div>
+            <div><img src="fencinggallery9.jpeg"></div>
+            <div><img src="fencinggallery8.jpg"></div>
+            <div><img src="fencinggallery10.jpeg"></div>
+            <div><img src="fencinggallery11.jpg"></div>
+            <div><img src="fencinggallery12.jpeg"></div>
+            <div><img src="fencinggallery13.jpeg"></div>
+        </table>
+    </body>
+</html>
